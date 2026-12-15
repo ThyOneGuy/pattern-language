@@ -1,0 +1,23 @@
+{
+  "name": "pattern-language",
+  "version": "1.0.0",
+  "description": "A pattern language for zoomable interfaces with semantic zoom, and the skills that derive a per-project project language from it and apply it to design work.",
+  "author": {
+    "name": "ThyOneGuy",
+    "url": "https://github.com/ThyOneGuy"
+  },
+  "homepage": "https://github.com/ThyOneGuy/pattern-language",
+  "repository": "https://github.com/ThyOneGuy/pattern-language",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "pattern-language",
+    "zoomable-user-interface",
+    "semantic-zoom",
+    "skills"
+  ],
+  "skills": [
+    "./skills/setup-pattern-language",
+    "./skills/pattern-language"
+  ]
+}
