@@ -4,7 +4,7 @@ This repository is a pattern language, in the form of Alexander, Ishikawa and Si
 
 ## Writing a pattern
 
-- One file per pattern in `language/`, numbered by scale with the largest first, and listed in `language/index.md`.
+- One file per pattern in `language/`, listed in `language/index.md` by scale with the largest first. A new pattern takes the next free number and keeps it, so a released number always names the same pattern.
 - Sections, in order:
   - the **Group**, **Sits in** and **Completed by** line, linking the patterns above and below (**Completed by** is omitted where nothing completes the pattern);
   - **Problem.** the need the pattern meets, stated as the user's need;

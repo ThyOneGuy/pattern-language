@@ -1,11 +1,11 @@
 # Pattern language
 
-A pattern language for interfaces that are zoomed rather than paged: one continuous space where every level shows only what answers its question. It follows the form of Alexander, Ishikawa and Silverstein's *A Pattern Language* (1977). Each pattern joins a problem, and the evidence behind it, to the core of its solution, so it can be used "a million times over, without ever doing it the same way twice."
+A pattern language for interfaces that are zoomed rather than paged: one continuous space where every level shows only what answers its question or serves a decision made there. It follows the form of Alexander, Ishikawa and Silverstein's *A Pattern Language* (1977). Each pattern joins a problem, and the evidence behind it, to the core of its solution, so it can be used "a million times over, without ever doing it the same way twice."
 
 ## How it works
 
 - **The pattern language** in [`language/`](language/index.md) is fixed per version. It changes only through a new release.
-- **A project language** is derived from it for each project, and lives in that project at `project-language/index.md`. It names the patterns the project takes, which of them are mandatory there, the question each level of the interface answers, and what is specific to the project. It links to each pattern at a pinned version and copies none of its text.
+- **A project language** is derived from it for each project, and lives in that project at `project-language/index.md`. It names the patterns the project takes, which of them are mandatory there, the question each level of the interface answers with the decisions made there, and what is specific to the project. It links to each pattern at a pinned version and copies none of its text.
 - **Two skills** operate it:
   - `/setup-pattern-language` is run by hand, once per project, and again to move to a newer version. It derives the project language and adds a pointer to the project's `CLAUDE.md` or `AGENTS.md`.
   - `pattern-language` runs on its own whenever an agent designs, builds, briefs or reviews an interface in that project.
@@ -24,8 +24,9 @@ A pattern language for interfaces that are zoomed rather than paged: one continu
 | 8 | [What now](language/08-what-now.md) | planning |
 | 9 | [Readiness by exception](language/09-readiness-by-exception.md) | planning |
 | 10 | [Least slack first](language/10-least-slack-first.md) | planning |
+| 11 | [Anchored words](language/11-anchored-words.md) | interface |
 
-A project takes the patterns whose problems it has. A single-page interface might take patterns 2 to 5, with the page standing in for Holotable; a tool that plans work in time might take all ten.
+A project takes the patterns whose problems it has. A single-page interface might take patterns 2 to 5 and 11, with the page standing in for Holotable; a tool that plans work in time might take them all.
 
 ## Install
 
