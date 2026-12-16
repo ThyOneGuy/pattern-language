@@ -10,7 +10,7 @@ Ordered by scale, largest first. Each pattern sits inside the ones above it and 
 4. [One question per level](04-one-question-per-level.md): each level carries only what answers its question.
 5. [Object constancy](05-object-constancy.md): every zoom is animated, so origin and destination stay in view.
 6. [Spatial memory](06-spatial-memory.md): each thing placed by structure keeps its place.
-7. [Light as material](07-light-as-material.md): holograms with glow and motion, in a dark room.
+7. [Light as material](07-light-as-material.md): holograms with glow in a dark room, where ambient motion and attention motion look different.
 
 ## Planning
 

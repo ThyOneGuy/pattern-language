@@ -12,7 +12,7 @@
       "name": "pattern-language",
       "source": "./",
       "description": "A pattern language for zoomable interfaces with semantic zoom, and the skills that derive a per-project project language from it and apply it to design work.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "ThyOneGuy",
         "url": "https://github.com/ThyOneGuy"
